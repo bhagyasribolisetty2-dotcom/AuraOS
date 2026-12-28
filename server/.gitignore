@@ -1,0 +1,24 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+*firebase-adminsdk*.json
+# Private environment variables
+.env
+.env.*
+!.env.example
+
+# Firebase Admin credentials
+*serviceAccount*.json
+*service-account*.json
+*firebase-adminsdk*.json
+credentials.json
+
+# Private backups
+*.before-*.mjs
+*.bak
+*.zip
+
+# Cloudflare credentials
+.cloudflared/

@@ -1,0 +1,402 @@
+
+/* ========================================
+   AURAOS — INTELLIGENT SYLLABUS MAPPING
+======================================== */
+
+.qmp-panel {
+  min-width: 0;
+  margin-top: 24px;
+}
+
+/* CONSENT */
+
+.qmp-consent {
+  padding: 20px;
+
+  background: var(--qpa-surface);
+
+  border: 1px solid var(--qpa-border);
+  border-radius: 14px;
+}
+
+.qmp-consent h3,
+.qmp-section h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin: 0 0 16px;
+
+  color: var(--qpa-text);
+
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.qmp-consent h3 svg,
+.qmp-section h3 svg {
+  color: var(--qpa-accent);
+  flex-shrink: 0;
+}
+
+.qmp-consent > p {
+  margin: 0 0 18px;
+
+  color: var(--qpa-muted);
+
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* DASHBOARD */
+
+.qmp-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.qmp-stat-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 14px;
+}
+
+/* COVERAGE */
+
+.qmp-coverage {
+  padding: 20px;
+
+  background: var(--qpa-surface);
+
+  border: 1px solid var(--qpa-border);
+  border-radius: 14px;
+}
+
+.qmp-coverage-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  margin-bottom: 12px;
+
+  font-size: 13px;
+}
+
+.qmp-coverage-heading strong {
+  color: var(--qpa-accent);
+  font-size: 17px;
+}
+
+.qmp-coverage > p {
+  margin: 12px 0 24px;
+
+  color: var(--qpa-muted);
+
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.qmp-coverage > p:last-child {
+  margin-bottom: 0;
+}
+
+.qmp-green-progress {
+  accent-color: #22c55e;
+}
+
+.qmp-green-progress::-webkit-progress-value {
+  background: #22c55e;
+}
+
+.qmp-green-progress::-moz-progress-bar {
+  background: #22c55e;
+}
+
+/* SECTIONS */
+
+.qmp-section {
+  padding: 20px;
+
+  min-width: 0;
+
+  background: var(--qpa-bg);
+
+  border: 1px solid var(--qpa-border);
+  border-radius: 14px;
+}
+
+/* MODULE DISTRIBUTION */
+
+.qmp-module-row {
+  margin-bottom: 22px;
+}
+
+.qmp-module-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+
+  margin-bottom: 12px;
+}
+
+.qmp-module-heading strong {
+  font-size: 13px;
+  font-weight: 550;
+
+  overflow-wrap: anywhere;
+}
+
+.qmp-module-heading span {
+  color: var(--qpa-accent);
+
+  font-size: 12px;
+  font-weight: 600;
+
+  flex-shrink: 0;
+}
+
+.qmp-module-row > small {
+  display: block;
+
+  margin-top: 9px;
+
+  color: var(--qpa-muted);
+  font-size: 11px;
+}
+
+.qmp-muted {
+  margin: 12px 0;
+
+  color: var(--qpa-muted);
+
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* WARNINGS */
+
+.qmp-warning-list {
+  padding-left: 22px;
+
+  color: var(--qpa-muted);
+
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* SEARCH AND FILTERS */
+
+.qmp-filters {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.5fr)
+    minmax(0, 1fr);
+
+  gap: 12px;
+}
+
+.qmp-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 11px 13px;
+
+  min-width: 0;
+
+  color: var(--qpa-muted);
+  background: var(--qpa-surface);
+
+  border: 1px solid var(--qpa-border);
+  border-radius: 9px;
+}
+
+.qmp-search > svg {
+  flex-shrink: 0;
+}
+
+.qmp-search input {
+  width: 100%;
+  min-width: 0;
+
+  color: var(--qpa-text);
+  background: transparent;
+
+  border: none;
+  outline: none;
+
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.qmp-search:focus-within {
+  border-color: var(--qpa-accent);
+}
+
+.qmp-filters select {
+  width: 100%;
+  min-width: 0;
+
+  padding: 11px 13px;
+
+  color: var(--qpa-text);
+  background: var(--qpa-surface);
+
+  border: 1px solid var(--qpa-border);
+  border-radius: 9px;
+
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.qmp-review-filter {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-top: 16px;
+
+  color: var(--qpa-muted);
+
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.qmp-review-filter input {
+  width: 16px;
+  height: 16px;
+
+  accent-color: #7c3aed;
+}
+
+/* QUESTION MAPPING DETAILS */
+
+.qmp-mapping-info {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 16px;
+
+  padding-top: 18px;
+  margin-top: 18px;
+
+  border-top: 1px solid var(--qpa-border);
+}
+
+.qmp-mapping-info > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+
+  min-width: 0;
+}
+
+.qmp-mapping-info small {
+  color: var(--qpa-muted);
+  font-size: 11px;
+}
+
+.qmp-mapping-info strong {
+  color: var(--qpa-text);
+
+  font-size: 13px;
+  font-weight: 550;
+
+  overflow-wrap: anywhere;
+}
+
+.qmp-mapping-info > p {
+  grid-column: 1 / -1;
+
+  margin: 0;
+
+  color: var(--qpa-muted);
+
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* CONFIDENCE INDICATORS */
+
+.qmp-confidence {
+  text-transform: capitalize;
+}
+
+.qmp-mapping-info .qmp-confidence.high {
+  color: #16a34a;
+}
+
+.qmp-mapping-info .qmp-confidence.medium {
+  color: #d97706;
+}
+
+.qmp-mapping-info .qmp-confidence.low,
+.qmp-mapping-info .qmp-confidence.unmapped {
+  color: #ef4444;
+}
+
+.dark .qmp-mapping-info .qmp-confidence.high,
+[data-theme="dark"] .qmp-confidence.high {
+  color: #4ade80;
+}
+
+.dark .qmp-mapping-info .qmp-confidence.medium,
+[data-theme="dark"] .qmp-confidence.medium {
+  color: #fbbf24;
+}
+
+.qmp-mapping-info .qmp-review-note {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+
+  grid-column: 1 / -1;
+
+  padding: 10px 12px;
+
+  color: #d97706;
+  background: rgba(245, 158, 11, 0.08);
+
+  border: 1px solid rgba(245, 158, 11, 0.2);
+  border-radius: 8px;
+
+  font-size: 12px;
+}
+
+.qmp-review-note svg {
+  flex-shrink: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+  .qmp-stat-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .qmp-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .qmp-section,
+  .qmp-consent,
+  .qmp-coverage {
+    padding: 15px;
+  }
+
+  .qmp-mapping-info {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

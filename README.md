@@ -1,124 +1,75 @@
-# 🌌 AuraOS — Your Intelligent Learning Companion
+# React + TypeScript + Vite
 
-**Learn Smarter. Prepare Better. Achieve More.**
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-AuraOS is an AI-powered academic learning platform designed to transform traditional education into a personalized, interactive and intelligent learning experience.
+Currently, two official plugins are available:
 
-## 🚀 Vision
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-To build a unified academic ecosystem where students can learn, understand, practice, revise and prepare for examinations through a single intelligent platform.
+## React Compiler
 
-## ✨ Key Features
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-- 🤖 **Aura AI** — Intelligent academic assistant.
-- 📚 **Subject & Syllabus Management** — Organized academic learning.
-- 📝 **Question Paper Analysis** — AI-powered question extraction and classification.
-- 🔁 **Repeated Question Detection** — Identify recurring examination questions.
-- 🎯 **Important Questions** — Prioritize high-value examination topics.
-- ✍️ **AI Exam Answers** — Marks-aware, structured academic answers.
-- 📊 **Academic Diagrams** — Technical diagrams, circuits, waveforms and mathematical graphs.
-- 📌 **Preparation Tracking** — Track question preparation, bookmarks and notes.
-- 🧠 **Smart Revision** — Support focused examination preparation.
-- 🎥 **Programming Video Recommendations** — Discover relevant educational resources.
+## Expanding the ESLint configuration
 
-## 🛠️ Technology Stack
+If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
-| Layer | Technologies |
-|---|---|
-| Frontend | React, TypeScript, Vite |
-| Backend | Node.js, Express.js |
-| Artificial Intelligence | Google Gemini |
-| Authentication | Firebase Authentication |
-| Database | Cloud Firestore |
-| Visualizations | SVG, Mermaid, Recharts |
-| Mathematical Rendering | KaTeX |
-| Version Control | Git & GitHub |
+```js
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{ts,tsx}'],
+    extends: [
+      // Other configs...
 
-## 🏗️ System Architecture
+      // Remove tseslint.configs.recommended and replace with this
+      tseslint.configs.recommendedTypeChecked,
+      // Alternatively, use this for stricter rules
+      tseslint.configs.strictTypeChecked,
+      // Optionally, add this for stylistic rules
+      tseslint.configs.stylisticTypeChecked,
 
-```mermaid
-flowchart TD
-    A[Student] --> B[AuraOS Frontend]
-    B --> C[Express Backend]
-    B --> D[Firebase Authentication]
-    B --> E[Cloud Firestore]
-    C --> F[Gemini AI]
-    C --> G[Question Paper Analysis]
-    C --> H[Academic Intelligence]
-    H --> I[Learning Content and Exam Answers]
+      // Other configs...
+    ],
+    languageOptions: {
+      parserOptions: {
+        project: ['./tsconfig.node.json', './tsconfig.app.json'],
+        tsconfigRootDir: import.meta.dirname,
+      },
+      // other options...
+    },
+  },
+])
+
 ```
 
-## 🔮 Development Roadmap
+You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
 
-- [x] Authentication
-- [x] Subject and syllabus management
-- [x] AI learning assistant
-- [x] Question paper analysis
-- [x] Repeated question detection
-- [x] Important question identification
-- [x] Preparation tracking
-- [ ] Universal academic visual intelligence
-- [ ] Advanced quiz and practice engine
-- [ ] Interactive DSA learning
-- [ ] Learning analytics
-- [ ] Gamification and achievements
-- [ ] Intelligent study planner
-- [ ] Progressive Web App
-- [ ] Production deployment
+```js
+// eslint.config.js
+import reactX from 'eslint-plugin-react-x'
+import reactDom from 'eslint-plugin-react-dom'
 
-## 💻 Getting Started
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{ts,tsx}'],
+    extends: [
+      // Other configs...
+      // Enable lint rules for React
+      reactX.configs['recommended-typescript'],
+      // Enable lint rules for React DOM
+      reactDom.configs.recommended,
+    ],
+    languageOptions: {
+      parserOptions: {
+        project: ['./tsconfig.node.json', './tsconfig.app.json'],
+        tsconfigRootDir: import.meta.dirname,
+      },
+      // other options...
+    },
+  },
+])
 
-Clone the repository:
-
-```bash
-git clone https://github.com/bhagyasribolisetty2-dotcom/AuraOS.git
-cd AuraOS
 ```
-
-Install frontend dependencies:
-
-```bash
-npm install
-```
-
-Start the frontend:
-
-```bash
-npm run dev
-```
-
-Install backend dependencies:
-
-```bash
-cd server
-npm install
-```
-
-Configure the required environment variables and Firebase credentials before starting the backend:
-
-```bash
-node index.mjs
-```
-
-## 🔐 Security
-
-Private API keys, service account credentials and environment files are intentionally excluded from this repository.
-
-## 🚧 Project Status
-
-**Actively under development**
-
-AuraOS is continuously evolving with new AI capabilities, academic tools and intelligent learning experiences.
-
-## 👩‍💻 Developer
-
-**Naga Satya Bhagya Sri Bolisetty**
-
-[GitHub](https://github.com/bhagyasribolisetty2-dotcom) | [LinkedIn](https://www.linkedin.com/in/naga-satya-bhagya-sri-b-a80714389)
-
----
-
-**AuraOS — Empowering the next generation of intelligent learners.**
-
-⭐ If you find this project interesting, consider starring the repository!
-

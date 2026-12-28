@@ -1,0 +1,305 @@
+
+/* =====================================
+   AURAOS DSA ANALYTICS
+===================================== */
+
+.dsa-analytics-page {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* STATISTICS */
+
+.dsa-analytics-stat-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.dsa-analytics-big-number {
+  font-size: 30px;
+  color: #22c55e;
+}
+
+/* CHARTS */
+
+.dsa-analytics-chart-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.dsa-analytics-chart-grid > section {
+  min-width: 0;
+}
+
+.dsa-analytics-chart {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.dsa-analytics-chart
+.recharts-default-tooltip {
+  border-radius: 10px !important;
+  font-size: 12px !important;
+  color: #111111 !important;
+}
+
+.dsa-difficulty-summary {
+  display: grid;
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.dsa-difficulty-summary > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  padding: 16px 8px;
+  border: 1px solid #88888825;
+  background: #88888808;
+  border-radius: 12px;
+}
+
+.dsa-difficulty-summary span {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.dsa-difficulty-summary strong {
+  font-size: 25px;
+}
+
+.dsa-difficulty-summary small {
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+/* LEVEL PROGRESS */
+
+.dsa-analytics-levels {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dsa-analytics-levels article {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px;
+  border: 1px solid #88888825;
+  background: #88888806;
+  border-radius: 13px;
+}
+
+.dsa-analytics-progress-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dsa-analytics-progress-heading h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.dsa-analytics-progress-heading strong {
+  font-size: 16px;
+  color: #60a5fa;
+}
+
+/* TOPIC PROGRESS */
+
+.dsa-analytics-topic-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.dsa-analytics-topic-grid article {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  background: #88888806;
+  border: 1px solid #88888825;
+  border-radius: 13px;
+  transition: border-color 0.2s ease;
+}
+
+.dsa-analytics-topic-grid article:hover {
+  border-color: #60a5fa60;
+}
+
+.dsa-analytics-topic-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.dsa-analytics-topic-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  opacity: 0.75;
+}
+
+/* RECOMMENDATIONS */
+
+.dsa-analytics-recommendations {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.dsa-analytics-recommendations article {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px;
+  border: 1px solid #88888830;
+  border-radius: 14px;
+  background: #88888806;
+}
+
+.dsa-analytics-recommendations article > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.dsa-analytics-recommendations article > svg {
+  flex-shrink: 0;
+}
+
+.dsa-analytics-recommendations span {
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: #a855f7;
+}
+
+.dsa-analytics-recommendations h3 {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.dsa-analytics-recommendations p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.7;
+  opacity: 0.75;
+}
+
+/* BOOKMARKS AND REVISION */
+
+.dsa-analytics-problems {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dsa-analytics-problems article {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 16px;
+  border: 1px solid #88888825;
+  background: #88888806;
+  border-radius: 12px;
+}
+
+.dsa-analytics-problems article > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.dsa-analytics-problems h3 {
+  font-size: 14px;
+  margin: 0 0 7px;
+}
+
+.dsa-analytics-problems span {
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* EMPTY STATES */
+
+.dsa-analytics-empty {
+  min-height: 230px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 15px;
+  padding: 25px;
+}
+
+.dsa-analytics-empty p {
+  max-width: 330px;
+  font-size: 12px;
+  line-height: 1.8;
+  opacity: 0.7;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+
+  .dsa-analytics-stat-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .dsa-analytics-chart-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+
+  .dsa-analytics-topic-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dsa-analytics-stat-grid {
+    gap: 10px;
+  }
+
+  .dsa-analytics-recommendations article {
+    flex-wrap: wrap;
+  }
+
+  .dsa-analytics-recommendations article a {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .dsa-analytics-problems article {
+    gap: 9px;
+    padding: 12px;
+  }
+
+  .dsa-analytics-problems h3 {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .dsa-analytics-topic-grid article {
+    transition: none;
+  }
+}

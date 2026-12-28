@@ -1,0 +1,256 @@
+
+/* ========================================
+   AURAOS — CONTROLLED SYLLABUS REMAPPING
+======================================== */
+
+.qrp-panel {
+  min-width: 0;
+
+  padding: 22px;
+  margin: 20px 0;
+
+  color: var(--qpa-text);
+  background: var(--qpa-surface);
+
+  border: 1px solid var(--qpa-border);
+  border-radius: 15px;
+}
+
+/* HEADER */
+
+.qrp-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  margin-bottom: 22px;
+}
+
+.qrp-icon {
+  display: grid;
+  place-items: center;
+
+  width: 46px;
+  height: 46px;
+
+  flex-shrink: 0;
+
+  color: var(--qpa-accent);
+  background: var(--qpa-accent-bg);
+
+  border-radius: 12px;
+}
+
+.qrp-heading h3 {
+  margin: 0 0 6px;
+
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.qrp-heading p {
+  margin: 0;
+
+  color: var(--qpa-muted);
+
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* START AND SESSION STATES */
+
+.qrp-start,
+.qrp-session {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.qrp-session {
+  align-items: center;
+
+  padding: 24px 12px;
+
+  text-align: center;
+}
+
+.qrp-session > svg {
+  color: var(--qpa-accent);
+}
+
+.qrp-session strong {
+  font-size: 14px;
+}
+
+.qrp-session p {
+  margin: 0;
+
+  color: var(--qpa-muted);
+
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* SAFETY INFORMATION */
+
+.qrp-safe-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  padding: 14px;
+
+  color: var(--qpa-text);
+  background: rgba(34, 197, 94, 0.06);
+
+  border: 1px solid rgba(34, 197, 94, 0.2);
+  border-radius: 10px;
+
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.qrp-safe-note > svg {
+  color: #22c55e;
+  flex-shrink: 0;
+}
+
+/* PREVIEW */
+
+.qrp-preview {
+  padding: 20px;
+  margin-top: 18px;
+
+  background: var(--qpa-bg);
+
+  border: 1px solid var(--qpa-border);
+  border-radius: 13px;
+}
+
+.qrp-preview > h3 {
+  margin: 0 0 10px;
+
+  font-size: 17px;
+}
+
+.qrp-preview > p {
+  margin: 0 0 18px;
+
+  color: var(--qpa-muted);
+
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.qrp-preview .qrp-safe-note {
+  margin-bottom: 18px;
+}
+
+/* STATISTICS */
+
+.qrp-stat-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 13px;
+
+  margin: 20px 0;
+}
+
+.qrp-stat-grid .qpa-stat {
+  min-width: 0;
+}
+
+.qrp-stat-grid .qpa-stat strong {
+  font-size: 24px;
+}
+
+.qrp-stat-grid .qrp-preserved {
+  color: #16a34a;
+}
+
+.qrp-stat-grid .qrp-review {
+  color: #d97706;
+}
+
+.dark .qrp-stat-grid .qrp-preserved,
+[data-theme="dark"] .qrp-preserved {
+  color: #4ade80;
+}
+
+.dark .qrp-stat-grid .qrp-review,
+[data-theme="dark"] .qrp-review {
+  color: #fbbf24;
+}
+
+.qrp-muted {
+  color: var(--qpa-muted);
+
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* PROGRESS */
+
+.qrp-progress {
+  margin-top: 20px;
+}
+
+.qrp-progress .qpa-progress-heading {
+  margin-bottom: 18px;
+}
+
+/* LAST REMAPPED INFORMATION */
+
+.qrp-last-update {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding-top: 16px;
+  margin-top: 22px;
+
+  color: var(--qpa-muted);
+
+  border-top: 1px solid var(--qpa-border);
+
+  font-size: 11px;
+}
+
+.qrp-last-update svg {
+  color: #22c55e;
+  flex-shrink: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+  .qrp-panel {
+    padding: 16px;
+  }
+
+  .qrp-preview {
+    padding: 14px;
+  }
+
+  .qrp-stat-grid {
+    gap: 9px;
+  }
+
+  .qrp-stat-grid .qpa-stat {
+    padding: 12px;
+  }
+
+  .qrp-stat-grid .qpa-stat strong {
+    font-size: 19px;
+  }
+
+  .qrp-start > button {
+    width: 100%;
+  }
+
+}
